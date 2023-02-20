@@ -1,0 +1,1 @@
+[![CodeQL](https://github.com/ZatmanOptionz24/fantastic-meme/actions/workflows/codeql.yml/badge.svg)](https://github.com/ZatmanOptionz24/fantastic-meme/actions/workflows/codeql.yml)
